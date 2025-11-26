@@ -1,0 +1,10 @@
+.cadre1{
+  display: flex;
+  justify-content: space-around;
+}
+.cadre{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
